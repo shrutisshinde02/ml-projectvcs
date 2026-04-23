@@ -1,0 +1,8 @@
+import pandas as pd
+
+df = pd.read_csv('../data/iris.csv')
+
+print("Shape:", df.shape)
+print("\nFirst 5 rows:\n", df.head())
+print("\nStatistics:\n", df.describe())
+print("\nMissing values:\n", df.isnull().sum())
